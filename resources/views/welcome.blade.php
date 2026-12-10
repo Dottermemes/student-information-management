@@ -9,7 +9,7 @@
 <body class="min-h-screen flex flex-col items-center justify-center bg-gray-50">
     
     <h1 class="text-5xl font-extrabold text-indigo-600 mb-4">
-        Hello and Welcome to SIM
+        Welcome to SIM
     </h1>
     
     <p class="text-xl text-gray-600 mb-8">
