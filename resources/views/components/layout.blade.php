@@ -23,8 +23,8 @@
 
     <nav class="flex items-center gap-5">
         @guest
-            <a href="{{ route('login') }}" class="font-bold text-gray-600 hover:text-indigo-600 transition-colors">Login</a>
-            <a href="{{ route('register') }}" class="font-bold text-gray-600 hover:text-indigo-600 transition-colors">Register</a>
+            <a href="{{ route('show.login') }}" class="font-bold text-gray-600 hover:text-indigo-600 transition-colors">Login</a>
+            <a href="{{ route('show.register') }}" class="font-bold text-gray-600 hover:text-indigo-600 transition-colors">Register</a>
         @endguest
 
         @auth

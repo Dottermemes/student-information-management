@@ -6,22 +6,22 @@
 
         <div class="form-group">
             <label for="name">Name:</label>
-            <input type="text" name="name" required value="{{ old('name') }}">
+            <input type="text" id="name" name="name" required value="{{ old('name') }}">
         </div>
 
         <div class="form-group">
             <label for="email">Email:</label>
-            <input type="email" name="email" required value="{{ old('email') }}">
+            <input type="email" id="email" name="email" required value="{{ old('email') }}">
         </div>
 
         <div class="form-group">
             <label for="password">Password:</label>
-            <input type="password" name="password" required>
+            <input type="password" id="password" name="password" required>
         </div>
 
         <div class="form-group">
             <label for="password_confirmation">Confirm Password:</label>
-            <input type="password" name="password_confirmation" required>
+            <input type="password" id="password_confirmation" name="password_confirmation" required>
         </div>
 
         <button type="submit" class="btn mt-4">Register</button>

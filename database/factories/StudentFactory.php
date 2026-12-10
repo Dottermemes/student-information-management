@@ -21,7 +21,7 @@ class StudentFactory extends Factory
             'name' => fake()->name(),
             'grade' => fake()->numberBetween(0, 100), 
             'info' => fake()->realText(500),
-            'school_id'=> School::inRandomOrder()->first()->id,
+            'school_id' => School::inRandomOrder()->value('id') ?? School::factory(),
         ];
     }
 }

@@ -6,12 +6,12 @@
 
         <div class="form-group">
             <label for="email">Email:</label>
-            <input type="email" name="email" required value="{{ old('email') }}">
+            <input type="email" id="email" name="email" required value="{{ old('email') }}">
         </div>
 
         <div class="form-group">
             <label for="password">Password:</label>
-            <input type="password" name="password" required>
+            <input type="password" id="password" name="password" required>
         </div>
 
         <button type="submit" class="btn mt-4">Log In</button>

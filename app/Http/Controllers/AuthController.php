@@ -25,6 +25,7 @@ class AuthController extends Controller
         $user = User::create($checkRegistration);
 
         Auth::login($user);
+        $request->session()->regenerate();
 
         return redirect()->route('student.index');
     }

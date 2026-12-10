@@ -13,6 +13,8 @@ class SchoolSeeder extends Seeder
      */
     public function run(): void
     {
-        School::factory()->count(10)->create();
+        if (School::count() === 0) {
+            School::factory()->count(10)->create();
+        }
     }
 }

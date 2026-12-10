@@ -2,5 +2,5 @@
 
 <div @class (['highlight'=> $highlight, 'card'])>
     {{ $slot }}
-    <a {{ $attributes }}" class="btn">View Information</a>
+    <a {{ $attributes }} class="btn">View Information</a>
 </div>
